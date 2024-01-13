@@ -1,0 +1,78 @@
+## Version 1.3.0
+### General
+- Updated icons for monster attack tables
+- All NPCs without spells and abilities now have zero WP. Prior to system version 1.7 the WP box for NPCs without any spells or abilities would be hidden, but from version 1.7 the WP box will be shown if the WP value is not zero.
+- Added banner to Foundry (v11) module screen
+### Rules
+- Added Credits journal page
+- Added healing formula to healing spells
+- Added Gesture as Requirement on on magic tricks
+- Natural weapon skills on animals are now hidden
+- Updated spells on actors
+### Adventure
+- Updated spells on actors
+
+## Version 1.2.0
+### General
+- Updated with latest official errata (2023-09-20)
+  - Rules: https://forum.frialigan.se/viewtopic.php?t=11823
+  - Adventures: https://forum.frialigan.se/viewtopic.php?t=11824
+### Rules
+- Orla Moonsilver was missing Hunting & Fishing
+- Added Boons & Banes on gear
+- Torch is now a weapon as described on p.52 in the rules.
+  - Replaced torches on premade characters.
+  - Existing characters need to replace the torch item if they want to use it as a weapon.
+### Adventure
+- Riddermound
+  - Added Vampiric Bats to scene.
+  - Added Goblin Dagger as Item.
+- Tower of Sighs
+  - Fixed Ursic's Bandits mispelled name
+### Solo rules
+- Fixed incorrect language in the Inspiration table
+
+## Version 1.1.0
+### General
+- Settings
+  - Added setting to skip YZE Combat initialization
+### Rules
+- Items
+  - Short bow cost changed to 25g
+  - Added Unarmed feature to Unarmed weapon
+- Macros
+  - Added macros for generating NPCs and Adventures
+- Tables
+  - Fixed table entries for "The Journey - 1. The journey is"
+  - Improved grammar in adventure tables
+  - Added index to the name of NPC tables
+  - Added Hunting table
+### Adventure
+- Journals
+  - Fixed incorrect language in The Village of the Day Before
+- Monsters
+  - Removed skills in incorrect language from 3 monsters.
+- Scenes
+  - Improvements to scene Road's End Inn (credit: aMediocreDad)
+
+## Version 1.0.0
+- General  
+  - Added punchcard tokens
+  - Updated from pdf version 1.0 to 1.2/1.4
+- Actors 
+  - Solo NPCs now have correct skill values
+- Journal
+  - Added journal for commands & macros
+  - Removed / changed text with incorrect language
+- Scenes
+  - Scale on Misty Vale changed from 2 meters to 2,5 km
+  - Added stone battlemap
+  - Added journal note when room has tiles
+  - Removed copy of Harga from scene
+- Spells
+  - Flight changed from Rank 1 to Rank 3
+  - Banish changed from Sphere to Ranged
+  - Correct language in Sense Magic.
+- Tables
+  - Results in table Profession - Mage changed from text to Profession
+  - Fixed hard coded formula for table Gear - Thief
