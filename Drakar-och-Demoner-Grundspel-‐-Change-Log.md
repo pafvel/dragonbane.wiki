@@ -1,0 +1,69 @@
+## Version 1.3.0
+### Allmänt
+- Uppdaterade ikoner för monsterattacktabeller.
+- Alla SLPer som varken har besvärjelser eller hjälteförmågor har nu noll VP. Innan version 1.7 på systemet så doldes VP-boxen på dessa SLPer, men från och med version 1.7 så kommer VP-boxen att synas om VP är större än noll.
+- La till grafik för Foundry (v11) modullista.
+### Regler
+- La till journalsida för Tillkännagivanden 
+- La till formel på besvärjelser som kan hela
+- La till gest som rekvisit för trolleritrick
+- Dolde färdigheter för naturliga vapen på vanliga djur
+- Uppdaterade besvärjelser på karaktärer
+### Äventyr
+- Uppdaterade besvärjelser på karaktärer
+
+## Version 1.2.0
+### Allmänt
+- Uppdaterade enligt senaste errata
+  - Regler: https://forum.frialigan.se/viewtopic.php?t=11821
+  - Äventyr: https://forum.frialigan.se/viewtopic.php?t=11822
+### Regler
+- La till fördelar och nackdelar på utrustning
+- Fackla är nu ett vapen.
+  - Bytte ut facklor på färdiga rollpersoner
+  - Existerande kartaktärer måste byta ut facklor om de vill använda dem som vapen.
+### Äventyr
+- Ridders rös
+  - La till Vampyrfladdermöss i scenen.
+  - La till svartalfsdolk som Föremål.
+
+## Version 1.1.0
+### Allmänt
+- Inställningar
+  - Lade till inställning för att hoppa över initialisering av YZE Combat
+### Regler
+- Föremål
+  - Pris på Kortbåge rättad till 25g
+  - Lade till egenskapen Obeväpnad till vapnet Obeväpnad
+- Makron
+  - Lade till makron för att generera SLP och Äventyr
+- Tabeller
+  - Förbättrade grammatik i tabellerna för Äventyr
+  - Lade till index i titlarna på SLP-tabeller
+  - Lade till tabellen Jakt
+### Äventyr
+- Karaktärer
+  - Rättade formel för skada i Odöda Förkämpar
+- Scener
+  - Förbättringar på scenen Vägs ändes värdshus (credit: aMediocreDad)
+
+
+## Version 1.0.0
+- Allmänt
+  - Lade till bilder på pappfigurer
+  - Uppdaterade från pdf version 1.0 till 1.2
+- Karaktärer 
+  - Solo SLPer har nu korrekta färdighetsvärden
+- Anteckningar
+  - Lade till anteckningar för kommandon och makron
+- Scener
+  - Skalan på Dimmornas Dal ämdrad från 2 meter till 2,5 km
+  - Lade till Stridskarta - Sten
+  - Lade till kommentar när en karta har brickor
+  - Tog bort kopia av Harga från scen
+- Bervärjelser
+  - Flyga ändrad fron Nivå 1 till Nivå 3
+  - Fördriva ändrad från Sfär to Avstånd
+- Tabeller
+  - Resultaten i tabellen Yrke - Magiker ändrade från text till Yrke
+
