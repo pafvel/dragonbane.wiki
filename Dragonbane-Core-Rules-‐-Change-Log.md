@@ -1,3 +1,6 @@
+![Dragonbane Cover](https://freeleaguepublishing.com/wp-content/uploads/2024/01/Dragonbane_Packshot2D.jpg)
+
+# [Dragonbane Core Rules on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 ## Version 1.3.0
 ### General
 - Updated icons for monster attack tables
