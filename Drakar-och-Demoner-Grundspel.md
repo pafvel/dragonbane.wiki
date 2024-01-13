@@ -1,3 +1,7 @@
+[Drakar och Demoner Grundspel on Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
+
+![Drakar och Demoner omslag](https://freeleaguepublishing.com/wp-content/uploads/2024/01/Drakar-och-Demoner_Packshot_2D.jpg)
+
 ## Version 1.3.0
 ### Allmänt
 - Uppdaterade ikoner för monsterattacktabeller.
