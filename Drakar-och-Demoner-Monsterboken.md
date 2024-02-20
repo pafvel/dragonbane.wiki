@@ -4,7 +4,7 @@
 # Versionshistorik
 ## Version 1.0.0
 ### Monsterboken
-Från kattfolk till karkioner, lyktgubbar till likätare, ulvar till urträd, och mycket mer – Monsterboken till nya Drakar och Demoner innehåller inte mindre än 63 fantastiska varelser för spelarnas rollpersoner att möta. Var och en beskrivs ingående i text och bild, samt såväl ett slumpmöte som ett frö till ett helt äventyr. Bland dessa sagovarelser finns hela nio nya spelbara släkten, alla med varsin unik förmåga.
+Från kattfolk till karkioner, lyktgubbar till likätare, ulvar till urträd, och mycket mer – Monsterboken till nya Drakar och Demoner innehåller inte mindre än 63 fantastiska varelser för spelarnas rollpersoner att möta. Var och en beskrivs ingående i text och bild, samt såväl ett slumpmöte som ett frö till ett helt äventyr. Bland dessa sagovarelser finns hela nio nya spelbara släkten, alla med varsin unik förmåga. Illustrerad av Johan Egerkrans och David Brasgalla.
 - 79 Aktörer som beskriver alla varelser i Monsterboken.
 - 18 Föremål med Släkten och Släktesförmågor till 9 nya spelbara släkten.
 - 10 Journaler med beskrivningar, slumpmöten och äventyrsidéer.
