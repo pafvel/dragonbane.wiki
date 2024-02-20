@@ -2,6 +2,17 @@
 
 # [Drakar och Demoner Grundspel på Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
 # Versionshistorik
+## Version 1.4.0
+### Rovriddarens Kastell
+- La till äventyret Rovriddarens Kastell. Äventyrets journal ligger i katalogen Regler.
+### Regler
+- La till dokumentation för hur man anger tränade färdigheter i Foundry när man skapar en karaktär.
+### Äventyr
+- Ändrade stil på rumsbeskrivningar.
+- Ändrade stil på beskrivningar av dolda ting.
+- La till länkar till skattkort.
+- La till föremål för kartan och statyettdelarna.
+- La till den saknade scenen för Um-Durmans krypta.
 ## Version 1.3.0
 ### Allmänt
 - Uppdaterade ikoner för monsterattacktabeller.
