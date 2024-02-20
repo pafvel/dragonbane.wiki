@@ -4,7 +4,7 @@
 # Version History
 ## Version 1.0.0
 ### Bestiary
-From cat people to chimeras, fairies to frog people, hippogriffs to hydras, and much more – this Bestiary for the Dragonbane roleplaying game includes no less than 63 wondrous creatures for the player characters to encounter. Each of them is brought to life in text and art, as well as a random encounter and a seed for a complete adventure. Among these fantastic beings, there are nine new playable kin, each with their own unique ability.
+From cat people to chimeras, fairies to frog people, hippogriffs to hydras, and much more – this Bestiary for the Dragonbane roleplaying game includes no less than 63 wondrous creatures for the player characters to encounter. Each of them is brought to life in text and art, as well as a random encounter and a seed for a complete adventure. Among these fantastic beings, there are nine new playable kin, each with their own unique ability. Gloriously illustrated by Johan Egerkrans and David Brasgalla.
 - 79 Actors describing all the creatures in the Bestiary.
 - 18 Items describing 9 playable kin and their kin abilities.
 - 10 Journals with creature descriptions, random encounters and adventure seeds.
