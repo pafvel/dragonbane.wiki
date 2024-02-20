@@ -2,6 +2,17 @@
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
+## Version 1.4.0
+### The Castle of the Robber Knight
+- Added The Castle of the Robber Knight. The adventure journal is located in the Rules directory.
+### Rules
+- Added documentation for how to select trained skills when creating a character in Foundry.
+### Adventure
+- Changed style on room descriptions.
+- Changed style on secrets.
+- Added links to treasure cards.
+- Added Items for the map and the statuette pieces.
+- Added missing scene for the Crypt of Um-Durman
 ## Version 1.3.0
 ### General
 - Updated icons for monster attack tables
