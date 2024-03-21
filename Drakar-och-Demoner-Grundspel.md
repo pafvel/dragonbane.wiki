@@ -2,6 +2,12 @@
 
 # [Drakar och Demoner Grundspel på Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
 # Versionshistorik
+## Version 1.4.1
+### Regler
+- Uppdaterade journalen för att stämma överens med v2 av regelboken.
+- Rättade sökvägen till ikonen för Fackla.
+### Äventyr
+- Kartan till Dimmornas Dal har nu lägre upplösning. Vissa spelare har rapporterat problem med att ladda in den högupplösta kartan, vilket nu förhoppningsvis blir åtgärdat. Den högupplösta kartan ligger i samma katalog som den nya.
 ## Version 1.4.0
 ### Rovriddarens Kastell
 - La till äventyret Rovriddarens Kastell. Äventyrets journal ligger i katalogen Regler.
