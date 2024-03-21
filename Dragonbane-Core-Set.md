@@ -2,6 +2,12 @@
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
+## Version 1.4.1
+### Rules
+- Updated the journal to match v2 of the core rule book.
+### Adventure
+- The default Misty Vale map is now lower resolution to address that the map sometimes doesn't load. The higher resolution map can be found in the same folder.
+- Replaced token with missing actor on Fort Malus.
 ## Version 1.4.0
 ### The Castle of the Robber Knight
 - Added The Castle of the Robber Knight. The adventure journal is located in the Rules directory.
