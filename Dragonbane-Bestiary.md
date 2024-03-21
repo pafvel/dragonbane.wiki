@@ -2,6 +2,13 @@
 
 # [Dragonbane Bestiary on Foundry VTT](https://foundryvtt.com/packages/dragonbane-bestiary)
 # Version History
+## Version 1.0.1
+### Wight
+- Updated text on one of the Wight's attacks.
+### Worg 
+- Fixed Worg encounter and adventure seed.
+### Miscellaneous
+- Fixed a few incorrect token names.
 ## Version 1.0.0
 ### Bestiary
 From cat people to chimeras, fairies to frog people, hippogriffs to hydras, and much more – this Bestiary for the Dragonbane roleplaying game includes no less than 63 wondrous creatures for the player characters to encounter. Each of them is brought to life in text and art, as well as a random encounter and a seed for a complete adventure. Among these fantastic beings, there are nine new playable kin, each with their own unique ability. Gloriously illustrated by Johan Egerkrans and David Brasgalla.
