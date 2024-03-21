@@ -2,6 +2,8 @@
 
 # [Monsterboken på Foundry VTT](https://foundryvtt.com/packages/dragonbane-monsterboken)
 # Versionshistorik
+## Version 1.0.1
+- Inkrementerade versionsnumret för att uppmana till import. Om Monsterboken importerades innan systemversion 1.8.1, så fick alla Monster och SLPer storlek Normal vid första importen.
 ## Version 1.0.0
 ### Monsterboken
 Från kattfolk till karkioner, lyktgubbar till likätare, ulvar till urträd, och mycket mer – Monsterboken till nya Drakar och Demoner innehåller inte mindre än 63 fantastiska varelser för spelarnas rollpersoner att möta. Var och en beskrivs ingående i text och bild, samt såväl ett slumpmöte som ett frö till ett helt äventyr. Bland dessa sagovarelser finns hela nio nya spelbara släkten, alla med varsin unik förmåga. Illustrerad av Johan Egerkrans och David Brasgalla.
