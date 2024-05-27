@@ -2,6 +2,10 @@
 
 # [Monsterboken på Foundry VTT](https://foundryvtt.com/packages/dragonbane-monsterboken)
 # Versionshistorik
+## Version 1.0.2
+### Allmänt
+- Åtgärdade att modulen inte kunde installeras med Foundry v12 på Unix-baserade system.
+- Tog bort varning för utfasad funktion i Foundry v12.
 ## Version 1.0.1
 - Inkrementerade versionsnumret för att uppmana till import. Om Monsterboken importerades innan systemversion 1.8.1, så fick alla Monster och SLPer storlek Normal vid första importen.
 ## Version 1.0.0
