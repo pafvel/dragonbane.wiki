@@ -2,6 +2,14 @@
 
 # [Drakar och Demoner Grundspel på Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
 # Versionshistorik
+## Version 1.4.2
+### Äventyr
+- La till föremålet Förgylld krona.
+### Soloäventyr
+- La till slumptabell för Ödestabellen.
+### Allmänt
+- Åtgärdade att modulen inte kunde installeras med Foundry v12 på Unix-baserade system.
+- Tog bort varning för utfasad funktion i Foundry v12.
 ## Version 1.4.1
 ### Regler
 - Uppdaterade journalen för att stämma överens med v2 av regelboken.
