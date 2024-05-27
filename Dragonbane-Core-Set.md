@@ -2,6 +2,15 @@
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
+## Version 1.4.2
+### General
+- Fixed installation issue in Foundry v12 on Unix-based systems.
+- Removed v12 deprecation warnings
+### Adventures
+- Added Gilded Crown item
+- Fixed incorrect damage formulas in Isle of Mist journal.
+### Solo rules
+- Added Fortune Chart
 ## Version 1.4.1
 ### Rules
 - Updated the journal to match v2 of the core rule book.
