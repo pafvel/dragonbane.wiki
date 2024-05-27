@@ -2,6 +2,10 @@
 
 # [Dragonbane Bestiary on Foundry VTT](https://foundryvtt.com/packages/dragonbane-bestiary)
 # Version History
+## Version 1.0.2
+### General
+- Fixed installation issue in Foundry v12 on Unix-based systems.
+- Removed v12 deprecation warnings
 ## Version 1.0.1
 ### Wight
 - Updated text on one of the Wight's attacks.
