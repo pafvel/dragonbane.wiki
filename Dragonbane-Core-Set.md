@@ -10,7 +10,7 @@
 - Added Gilded Crown item
 - Fixed incorrect damage formulas in Isle of Mist journal.
 ### Solo rules
-- Added Fortune Chart
+- Added RollTable for Fortune Chart
 ## Version 1.4.1
 ### Rules
 - Updated the journal to match v2 of the core rule book.
