@@ -2,6 +2,15 @@
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
+## Version 1.5
+### General
+- Updated database from v10 to v11. This means that Foundry v10 is no longer supported.
+### Rules
+- Added Injury items and updated the Severe Injuries table.
+- Changed naming of many items that had a comma in their name. For example: "Warhammer, Light" is now "Light Warhammer".
+### Adventures
+- Added new journal styling to embedded named NPCs and Monsters.
+- Added Deep wounds to Emrys.
 ## Version 1.4.2
 ### General
 - Fixed installation issue in Foundry v12 on Unix-based systems.
