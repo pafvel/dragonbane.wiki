@@ -2,7 +2,7 @@
 
 # [Drakar och Demoner Grundspel på Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
 # Versionshistorik
-## Version 1.5
+## Version 1.5.0
 ### Allmänt
 - Uppdaterade databasen från Foundry v10 till v11. Detta innebär att Foundry v10 inte längre stöds.
 ### Regler
