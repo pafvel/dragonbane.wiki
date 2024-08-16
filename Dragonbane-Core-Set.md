@@ -2,7 +2,7 @@
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
-## Version 1.5
+## Version 1.5.0
 ### General
 - Updated database from v10 to v11. This means that Foundry v10 is no longer supported.
 ### Rules
