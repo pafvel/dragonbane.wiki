@@ -2,6 +2,15 @@
 
 # [Drakar och Demoner Grundspel på Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
 # Versionshistorik
+## Version 1.5
+### Allmänt
+- Uppdaterade databasen från Foundry v10 till v11. Detta innebär att Foundry v10 inte längre stöds.
+### Regler
+- La till föremål för Skador och uppdaterade tabellen för Svåra skador.
+- Ändrade namn på många föremål som hade kommatecken i namnet. Till exempel: "Stridshammare, lätt" heter nu "Lätt stridshammare".
+### Äventyr
+- La till ny stil i journalen på inbäddade namngivna SLP-er och monster.
+- La till skadan Djupa sår på Emrys.
 ## Version 1.4.2
 ### Allmänt
 - Åtgärdade att modulen inte kunde installeras med Foundry v12 på Unix-baserade system.
