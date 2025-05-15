@@ -1,0 +1,10 @@
+![Bestiary Cover](https://freeleaguepublishing.com/wp-content/uploads/2024/11/DoD_aransvag_cover_Foundry_dark-600x600.jpg)
+
+# [Drakar och Demoner Ärans Väg på Foundry VTT](https://foundryvtt.com/packages/dragonbane-aransvag)
+# Versionshistorik
+## Version 2.0
+### Allmänt
+- Verifierade kompatibilitet med Foundry VTT version 13.
+- La till färdighetsvärden på Karlak Sol-Tar.
+## Version 1.0
+- Initial version.
