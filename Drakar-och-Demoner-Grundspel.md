@@ -1,4 +1,4 @@
-![Drakar och Demoner omslag](https://freeleaguepublishing.com/wp-content/uploads/2024/01/Drakar-och-Demoner_Packshot_2D.jpg)
+![Drakar och Demoner omslag](https://freeleaguepublishing.com/wp-content/uploads/2023/09/Drakar-och-Demoner_Packshot_2D_VTT-600x600.jpg)
 
 # [Drakar och Demoner Grundspel på Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
 # Versionshistorik
