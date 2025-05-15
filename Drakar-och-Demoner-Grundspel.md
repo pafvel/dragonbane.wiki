@@ -2,6 +2,10 @@
 
 # [Drakar och Demoner Grundspel på Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
 # Versionshistorik
+## Version 2.0
+### Allmänt
+- Verifierade kompatibilitet med Foundry VTT version 13.
+- Ökade antal initiativkort från 10 till 20.
 ## Version 1.5.1
 ### Äventyr
 - Rättade trasig referens till Gorm.
