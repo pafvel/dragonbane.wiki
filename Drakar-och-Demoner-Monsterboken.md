@@ -4,7 +4,7 @@
 # Versionshistorik
 ## Version 2.0
 ### Allmänt
-- Verifierade kompatibilitet med Foundry VTT version 13.
+- Kompatibilitet med Foundry VTT version 13.
 - Uppdaterade databasen från v10 till v11. Foundry v10 stöds inte längre.
 ## Version 1.0.2
 ### Allmänt
