@@ -1,4 +1,4 @@
-![Dragonbane Cover](https://freeleaguepublishing.com/wp-content/uploads/2024/01/Dragonbane_Packshot2D.jpg)
+![Dragonbane Cover](https://freeleaguepublishing.com/wp-content/uploads/2023/09/Dragonbane_Packshot2D-600x600.jpg)
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
