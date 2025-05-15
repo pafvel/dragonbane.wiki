@@ -1,4 +1,4 @@
-![Monsterboken omslag](https://freeleaguepublishing.com/wp-content/uploads/2023/11/Drakar-och-Demoner_Monsterboken_Packshot_3D-600x600.jpg)
+![Monsterboken omslag](https://freeleaguepublishing.com/wp-content/uploads/2024/02/DoD_monsterboken_foundry-600x600.jpg)
 
 # [Monsterboken på Foundry VTT](https://foundryvtt.com/packages/dragonbane-monsterboken)
 # Versionshistorik
