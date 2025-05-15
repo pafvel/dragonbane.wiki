@@ -1,4 +1,4 @@
-![Bestiary Cover](https://freeleaguepublishing.com/wp-content/uploads/2024/11/Dragonbane_PoG_cover_Foundry_dark-600x600.jpg)
+![Bestiary Cover](https://freeleaguepublishing.com/wp-content/uploads/2024/05/DB_-Path_of_Glory_cover_small.jpg)
 
 # [Dragonbane Path of Glory on Foundry VTT](https://foundryvtt.com/packages/dragonbane-pathofglory)
 # Version History
