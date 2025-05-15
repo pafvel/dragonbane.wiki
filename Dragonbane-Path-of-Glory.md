@@ -1,0 +1,11 @@
+![Bestiary Cover](https://freeleaguepublishing.com/wp-content/uploads/2024/11/Dragonbane_PoG_cover_Foundry_dark-600x600.jpg)
+
+# [Dragonbane Path of Glory on Foundry VTT](https://foundryvtt.com/packages/dragonbane-bestiary)
+# Version History
+## Version 2.0
+### General
+- Added skill values to Karlak Sol-Tar.
+- Fixed a typo in Is-Hel.
+- Verified Foundry VTT version 13 compatibility.
+## Version 1.0
+- Initial version.
