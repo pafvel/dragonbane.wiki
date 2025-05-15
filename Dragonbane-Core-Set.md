@@ -2,6 +2,11 @@
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
+## Version 2.0
+### General
+- Verified Foundry VTT version 13 compatibility.
+- Increased Initiative deck size from 10 to 20 cards.
+- Fixed missing text in The Price of Digging table.
 ## Version 1.5.1
 ### Adventures
 - Fixed broken image link in Dead Eyes Cave.
