@@ -4,8 +4,8 @@
 # Version History
 ## Version 2.0
 ### General
+- Verified Foundry VTT version 13 compatibility.
 - Added skill values to Karlak Sol-Tar.
 - Fixed a typo in Is-Hel.
-- Verified Foundry VTT version 13 compatibility.
 ## Version 1.0
 - Initial version.
