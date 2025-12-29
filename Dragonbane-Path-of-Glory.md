@@ -2,6 +2,11 @@
 
 # [Dragonbane Path of Glory on Foundry VTT](https://foundryvtt.com/packages/dragonbane-pathofglory)
 # Version History
+## Version 2.1
+### General
+- Fixed links to art assets that referred to the core module.
+### Scenes
+- Minor improvements to the lighting in the Hobgoblin Cave.
 ## Version 2.0
 ### General
 - Foundry VTT version 13 compatibility.
