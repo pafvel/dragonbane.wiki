@@ -2,6 +2,11 @@
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
+## Version 2.1
+### Adventures
+- Fixed token name on rude bandits.
+### Rules
+- Fixed entries in the treasure table that were broken when using Foundry v12.
 ## Version 2.0
 ### General
 - Verified Foundry VTT version 13 compatibility.
