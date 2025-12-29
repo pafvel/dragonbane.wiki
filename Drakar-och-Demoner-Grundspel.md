@@ -2,6 +2,9 @@
 
 # [Drakar och Demoner Grundspel på Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
 # Versionshistorik
+## Version 2.1
+### Regler
+- Rättade vissa resultat i skattetabellen som var trasiga om man använde Foundry v12.
 ## Version 2.0
 ### Allmänt
 - Verifierade kompatibilitet med Foundry VTT version 13.
