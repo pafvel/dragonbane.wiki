@@ -2,6 +2,12 @@
 
 # [Drakar och Demoner Ärans Väg på Foundry VTT](https://foundryvtt.com/packages/dragonbane-aransvag)
 # Versionshistorik
+## Version 2.1
+### Allmänt
+- Rättade sökvägar till grafik som refererade till grundmodulen så att de refererar till Ärans Väg istället.
+### Scener
+- Förbättringar av ljussättningen i Vättegrottan.
+
 ## Version 2.0
 ### Allmänt
 - Verifierade kompatibilitet med Foundry VTT version 13.
