@@ -6,7 +6,7 @@
 ### General
 - Fixed links to art assets that referred to the core module so they now refer to Path of Glory instead.
 ### Scenes
-- Minor improvements to the lighting in the Hobgoblin Cave.
+- Improvements to the lighting in the Hobgoblin Cave.
 ## Version 2.0
 ### General
 - Foundry VTT version 13 compatibility.
