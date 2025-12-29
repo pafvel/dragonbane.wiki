@@ -4,7 +4,7 @@
 # Version History
 ## Version 2.1
 ### General
-- Fixed links to art assets that referred to the core module.
+- Fixed links to art assets that referred to the core module so they now refer to Path of Glory instead.
 ### Scenes
 - Minor improvements to the lighting in the Hobgoblin Cave.
 ## Version 2.0
