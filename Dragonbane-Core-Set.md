@@ -2,6 +2,9 @@
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
+## Version 2.2
+- Updated version compatibility info.
+- Fixed incorrect stats for Wolf.
 ## Version 2.1
 ### Adventures
 - Fixed token name on rude bandits.
