@@ -2,6 +2,8 @@
 
 # [Monsterboken på Foundry VTT](https://foundryvtt.com/packages/dragonbane-monsterboken)
 # Versionshistorik
+## Version 2.1
+- Uppdaterade informatiom om kompatibilitet.
 ## Version 2.0
 ### Allmänt
 - Kompatibilitet med Foundry VTT version 13.
