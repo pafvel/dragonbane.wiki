@@ -2,6 +2,9 @@
 
 # [Dragonbane Bestiary on Foundry VTT](https://foundryvtt.com/packages/dragonbane-bestiary)
 # Version History
+## Version 2.1
+- Updated version compatibility info.
+- Removed duplicate text in Naiad description.
 ## Version 2.0
 - Verified Foundry VTT version 13 support.
 - Updated database from v10 to v11. This means that Foundry v10 is no longer supported.
