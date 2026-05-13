@@ -2,6 +2,8 @@
 
 # [Drakar och Demoner Ärans Väg på Foundry VTT](https://foundryvtt.com/packages/dragonbane-aransvag)
 # Versionshistorik
+## Version 2.2
+- Uppdaterade informatiom om kompatibilitet.
 ## Version 2.1
 ### Allmänt
 - Rättade sökvägar till grafik som refererade till grundmodulen så att de refererar till Ärans Väg istället.
