@@ -2,6 +2,8 @@
 
 # [Dragonbane Path of Glory on Foundry VTT](https://foundryvtt.com/packages/dragonbane-pathofglory)
 # Version History
+## Version 2.2
+- Updated version compatibility info.
 ## Version 2.1
 ### General
 - Fixed links to art assets that referred to the core module so they now refer to Path of Glory instead.
