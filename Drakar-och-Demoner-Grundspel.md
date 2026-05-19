@@ -4,6 +4,7 @@
 # Versionshistorik
 ## Version 2.2
 - Uppdaterade informatiom om kompatibilitet.
+- Kommandona /treasure och /skatt fungerar nu i Foundry v14.
 ## Version 2.1
 ### Regler
 - Rättade vissa resultat i skattetabellen som var trasiga om man använde Foundry v12.
