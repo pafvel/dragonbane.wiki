@@ -5,6 +5,7 @@
 ## Version 2.2
 - Updated version compatibility info.
 - Fixed incorrect stats for Wolf.
+- The /treasure command now works in Foundry v14.
 ## Version 2.1
 ### Adventures
 - Fixed token name on rude bandits.
