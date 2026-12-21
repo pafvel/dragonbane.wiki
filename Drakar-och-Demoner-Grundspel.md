@@ -2,6 +2,22 @@
 
 # [Drakar och Demoner Grundspel på Foundry VTT](https://foundryvtt.com/packages/dragonbane-grundspel)
 # Versionshistorik
+## Version 2.3
+### Innehåll
+- Tillstånd finns nu som Skador, så att SLP och monster kan få tillstånd.
+- Nya alternativa spelfigurer för rövare från "Pappfigurer – Vänner & Fiender".
+- Rättat besvärjelsen Tala med djur, där tidsåtgång och varaktighet var omkastade.
+- Rättat skada och färdighetsvärden för Häst.
+- Rättat färdighetsvärden för Varg.
+### Äventyr
+- Rättat egenskapskravet för Stangenrist.
+- Lagt till den saknade förklaringen till vattennivåerna på kartan över Bothilds bryte.
+- Rättat Ukkas beskurna porträtt och Thorendils spelfigur.
+- Okvid har nu eget porträtt och egen spelfigur i stället för den generiska trollbilden.
+- Ornamenterad Dolk har inte längre något pris och är Unik.
+### Makron
+- Makrona för att Skapa SLP, Uppdrag, Resa och Äventyrsplats använder nu den synlighet som är vald i chatten, så att resultaten kan hållas privata.
+- Åtgärdat varningar om föråldrad kod i Foundry v13 och senare.
 ## Version 2.2
 - Uppdaterade informatiom om kompatibilitet.
 - Kommandona /treasure och /skatt fungerar nu i Foundry v14.
