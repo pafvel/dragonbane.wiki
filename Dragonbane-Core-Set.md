@@ -2,6 +2,23 @@
 
 # [Dragonbane Core Set on Foundry VTT](https://foundryvtt.com/packages/dragonbane-coreset)
 # Version History
+## Version 2.3
+### Rules
+- Added conditions as Injuries, so NPCs and monsters can have conditions.
+- Added robber punchboard tokens from the Friends & Foes Standee Set.
+- Fix for the Grimoire roll formula in the treasure table.
+- Fix for Animal Whisperer having casting time and duration swapped.
+- Fix for incorrect Horse kick damage.
+- Fix for incorrect Wolf skill values.
+### Adventures
+- Fix for Fiendcrusher STR requirement.
+- Added the missing water level legend on the Bothild's Lode map.
+- Fix for Ukka's cropped portrait and Thorendil's token image.
+- Okvid now uses its own portrait and token instead of the generic troll.
+- Fix for Strange Ornate Dagger having a cost and common supply.
+### Macros
+- The Create NPC, The Quest, The Journey and The Adventure Site macros now use the roll mode selected in chat, so results can be kept private.
+- Fixed deprecation warnings in Foundry v13 and later.
 ## Version 2.2
 - Updated version compatibility info.
 - Fixed incorrect stats for Wolf.
